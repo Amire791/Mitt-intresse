@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+
+/* bild vänster, text höger */
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px;
+}
+
+.club-image {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Textdelen */
+.text-box {
+  max-width: 600px;
+}
+
+.text-box h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: left;
+}
+
+/* Svarta rutan för text */
+.info-box {
+  background: black;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  line-height: 1.6;
+}
